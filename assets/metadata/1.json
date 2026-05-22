@@ -1,7 +1,7 @@
 {
   "name": "Cosmic Genesis #1",
   "description": "The genesis NFT of the Cosmic Collection - where it all begins.",
-  "image": "IMAGE_URI_1",
+  "image": "https://gateway.pinata.cloud/ipfs/QmTKSQRFbh51VqfP6GorGcBTBr2dXx5pzadP5KiN8m6G2s",
   "external_url": "https://my-nft-collection.vercel.app",
   "attributes": [
     { "trait_type": "Series", "value": "Genesis" },

@@ -34,6 +34,15 @@ contract MyNFT is ERC721, ERC721Enumerable, ERC721URIStorage, Ownable {
         emit MintPriceUpdated(_newPrice);
     }
 
+    event TokenURIUpdated(uint256 indexed tokenId, string newUri);
+
+    /// @notice Owner can update tokenURI after minting
+    function setTokenURI(uint256 tokenId, string memory uri) external onlyOwner {
+        _requireOwned(tokenId);
+        _setTokenURI(tokenId, uri);
+        emit TokenURIUpdated(tokenId, uri);
+    }
+
     /// @notice Owner mints NFT for free
     function mint(address to, string memory uri) external onlyOwner returns (uint256) {
         uint256 tokenId = ++_nextTokenId;

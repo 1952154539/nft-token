@@ -1,7 +1,7 @@
 {
   "name": "Infinity Stone #3",
   "description": "A stone of infinite power, forged in the heart of the blockchain.",
-  "image": "IMAGE_URI_3",
+  "image": "https://gateway.pinata.cloud/ipfs/QmPLRAR2JBgsAbd7J1zSEMaK87N4MgQDwtjBSttNBfxzrb",
   "external_url": "https://my-nft-collection.vercel.app",
   "attributes": [
     { "trait_type": "Series", "value": "Mythic" },
