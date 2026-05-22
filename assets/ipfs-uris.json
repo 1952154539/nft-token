@@ -1,0 +1,13 @@
+{
+  "images": {
+    "1": "ipfs://QmTKSQRFbh51VqfP6GorGcBTBr2dXx5pzadP5KiN8m6G2s",
+    "2": "ipfs://QmVaHt3oFTyEdP2DXR4sdZMBzEkjGt3VQ27k3vTnruQiJz",
+    "3": "ipfs://QmPLRAR2JBgsAbd7J1zSEMaK87N4MgQDwtjBSttNBfxzrb"
+  },
+  "metadata": {
+    "1": "ipfs://QmRtBFAfYHXwRg5NgPuXnQQdMDnS1LutH5JVdtNFEwwtkx",
+    "2": "ipfs://QmTXgNW24yLJTr7UeuCZwexne64ospRnbx3Djhh29p8LBx",
+    "3": "ipfs://QmRWg8yxVcu6vEq3cR8PcXqSu3WTJLsK6AuU6Jb6vfCCX6"
+  },
+  "baseURI": ""
+}

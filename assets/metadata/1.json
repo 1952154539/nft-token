@@ -1,0 +1,12 @@
+{
+  "name": "Cosmic Genesis #1",
+  "description": "The genesis NFT of the Cosmic Collection - where it all begins.",
+  "image": "IMAGE_URI_1",
+  "external_url": "https://my-nft-collection.vercel.app",
+  "attributes": [
+    { "trait_type": "Series", "value": "Genesis" },
+    { "trait_type": "Rarity", "value": "Legendary" },
+    { "trait_type": "Element", "value": "Cosmic" },
+    { "trait_type": "Power", "value": "100" }
+  ]
+}

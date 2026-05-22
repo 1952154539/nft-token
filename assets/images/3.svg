@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1b1035"/>
+      <stop offset="100%" style="stop-color:#2d1b69"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a855f7"/>
+      <stop offset="100%" style="stop-color:#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#bg3)"/>
+  <path d="M250 80 L350 160 L350 320 L250 400 L150 320 L150 160 Z" fill="none" stroke="url(#purple)" stroke-width="4"/>
+  <text x="250" y="255" text-anchor="middle" fill="url(#purple)" font-size="64" font-family="serif">∞</text>
+  <text x="250" y="440" text-anchor="middle" fill="#e0e0e0" font-size="28" font-family="sans-serif">Infinity Stone</text>
+  <text x="250" y="475" text-anchor="middle" fill="#888" font-size="16" font-family="sans-serif">Power beyond measure</text>
+  <circle cx="250" cy="240" r="35" fill="none" stroke="#a855f7" stroke-width="1" opacity="0.4"/>
+  <circle cx="250" cy="240" r="55" fill="none" stroke="#6366f1" stroke-width="1" opacity="0.3"/>
+  <circle cx="250" cy="240" r="75" fill="none" stroke="#8b5cf6" stroke-width="1" opacity="0.2"/>
+</svg>

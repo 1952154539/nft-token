@@ -1,0 +1,12 @@
+{
+  "name": "Cyber Codex #2",
+  "description": "Ancient digital wisdom encoded in the blockchain.",
+  "image": "IMAGE_URI_2",
+  "external_url": "https://my-nft-collection.vercel.app",
+  "attributes": [
+    { "trait_type": "Series", "value": "Digital" },
+    { "trait_type": "Rarity", "value": "Epic" },
+    { "trait_type": "Element", "value": "Cyber" },
+    { "trait_type": "Power", "value": "85" }
+  ]
+}

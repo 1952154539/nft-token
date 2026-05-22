@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f2027"/>
+      <stop offset="100%" style="stop-color:#203a43"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d2ff"/>
+      <stop offset="100%" style="stop-color:#3a7bd5"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#bg2)"/>
+  <rect x="120" y="100" width="260" height="260" rx="20" fill="none" stroke="url(#cyan)" stroke-width="4"/>
+  <text x="250" y="245" text-anchor="middle" fill="url(#cyan)" font-size="72" font-family="monospace">&lt;/&gt;</text>
+  <text x="250" y="390" text-anchor="middle" fill="#e0e0e0" font-size="28" font-family="sans-serif">Cyber Codex</text>
+  <text x="250" y="430" text-anchor="middle" fill="#888" font-size="16" font-family="sans-serif">Digital wisdom preserved</text>
+  <circle cx="120" cy="100" r="8" fill="#00d2ff"/>
+  <circle cx="380" cy="100" r="8" fill="#00d2ff"/>
+  <circle cx="120" cy="360" r="8" fill="#3a7bd5"/>
+  <circle cx="380" cy="360" r="8" fill="#3a7bd5"/>
+</svg>
